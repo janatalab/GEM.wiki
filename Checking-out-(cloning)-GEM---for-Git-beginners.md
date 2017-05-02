@@ -1,4 +1,3 @@
-# Checking out (cloning) the GEM repository - for Git beginners
 ### Prepared by Lauren Fink
 #### May 2017
 
