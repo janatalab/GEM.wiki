@@ -1,0 +1,44 @@
+Outlined below are all surveys used during GEM experiments. A brief description of each is given, with links to download the instruments for your own use. 
+
+## The Goldsmith's Musical Sophistication Index (Gold-MSI):
+Developed by Müllensiefen, Gingras, Musil, and Stewart (2014), the Gold-MSI is a valid and reliable instrument for assessing musicality in "musicians" and "non-musicians." One of its core tenents is that "non-musicians" are more musical than previously thought - we just haven't been asking the right questions. Müllensiefen et al. (2014) developed a variety of new items aimed at assessing a broader range of human musical sophistication that is not based in formal musical training, such as talking about music with others or using music as a tool to regulate emotions. 
+
+Musical sophistication measured via the Gold-MSI is comprised of one general sophistication factor and five subfactors as follows:
+
+- Active Musical Engagement
+- Perceptual Abilities
+- Musical Training
+- Singing Abilities
+- Sophisticated Emotional Engagement with Music
+
+All materials relevant to the Gold-MSI, including item scoring templates, are [freely available for download](http://www.gold.ac.uk/music-mind-brain/gold-msi/).
+
+To adapt the Gold-MSI for GEM experiments, and to automate scoring, we use Ensemble (Tomic & Janata, 2007) - a Web-based system for psychology survey and experiment management. Ensemble is [freely available for download](http://atonal.ucdavis.edu/ensemble/)
+
+
+## The Ten-Item Personality Inventory (TIPI) 
+TIPI is a brief version of the Big-Five instrument. The Big-Five personality factors are Extraversion, Agreeableness, Conscientiousness, Emotional Stability, and Openness to Experience. TIPI has been elaborated and validated in Gosling, Rentfrow, and Swann, (2003). Their paper, the inventory, scoring norms, and a scoring spreadsheet are [all freely downloadable](http://gosling.psy.utexas.edu/scales-weve-developed/ten-item-personality-measure-tipi/).
+
+## Brief form of the Affective Neuroscience Personality Scales (BANPS)
+Details coming soon...
+
+## GEM-specific surveys:
+Following each GEM jam, participants are asked the following questions on a five-point scale:
+- To what extent did you feel in the groove?
+- To what extent did you want to continue the session?
+- To what extent do you think you performed better or worse than others in the jamming group? 
+> 1 = significantly worse, 2 = somewhat worse, 3 = all performed equally or I did not notice differences between myself and the group, 4 = somewhat better, 5 = significantly better
+
+More details coming soon...
+
+
+
+### References
+Barrett, F.S., Robins, R.W., & Janata, P. (2013) A brief form of the Affective Neuroscience Personality Scales.
+*Psychological Assessment, 25*(3), 826-843.
+
+Gosling, S.D., Rentfrow, P.J., & Swann, W.B. (2003). A very brief measure of the Big-Five personality domains. *J Res Pers 37*, 504–528.
+
+Müllensiefen, D., Gingras, B., Musil, J., & Stewart L. (2014). The Musicality of Non-Musicians: An Index for Assessing Musical Sophistication in the General Population. *PLoS ONE, 9*(2): e89642. doi:10.1371/journal.pone.0089642
+
+Tomic, S. T., & Janata, P. (2007). Ensemble: A Web-based system for psychology survey and experiment management. *Behavior Research Methods, 39*(3), 635-650. 
