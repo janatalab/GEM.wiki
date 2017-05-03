@@ -31,7 +31,8 @@ Following each GEM jam, participants are asked the following questions on a five
 
 More details coming soon...
 
-
+## Cooperation assessments
+Details coming soon...
 
 ### References
 Barrett, F.S., Robins, R.W., & Janata, P. (2013) A brief form of the Affective Neuroscience Personality Scales.
