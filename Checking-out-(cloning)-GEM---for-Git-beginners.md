@@ -29,7 +29,7 @@
 
 ### Potentially useful resources:
 
-**Git reference guides:**
+Git reference guides:
 
 [Reference list from git](https://git-scm.com/doc/ext)
 
@@ -39,7 +39,7 @@
 
 [Git branching](http://gitref.org/branching/#branch)
 
-**Command Line reference guides:**
+Command Line reference guides:
 
 [Mac Terminal commands](https://ss64.com/osx/)
 
