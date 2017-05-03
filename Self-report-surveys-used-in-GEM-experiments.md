@@ -22,6 +22,9 @@ TIPI is a brief version of the Big-Five instrument. The Big-Five personality fac
 ## Brief form of the Affective Neuroscience Personality Scales (BANPS)
 Details coming soon...
 
+## Cooperation assessments
+Details coming soon...
+
 ## GEM-specific surveys:
 Following each GEM jam, participants are asked the following questions on a five-point scale:
 - To what extent did you feel in the groove?
@@ -30,9 +33,6 @@ Following each GEM jam, participants are asked the following questions on a five
 > 1 = significantly worse, 2 = somewhat worse, 3 = all performed equally or I did not notice differences between myself and the group, 4 = somewhat better, 5 = significantly better
 
 More details coming soon...
-
-## Cooperation assessments
-Details coming soon...
 
 ### References
 Barrett, F.S., Robins, R.W., & Janata, P. (2013) A brief form of the Affective Neuroscience Personality Scales.
