@@ -1,3 +1,5 @@
+### Prepared by Lauren Fink
+
 Outlined below are all surveys used during GEM experiments. A brief description of each is given, with links to download the instruments for your own use. 
 
 ## The Goldsmith's Musical Sophistication Index (Gold-MSI):
