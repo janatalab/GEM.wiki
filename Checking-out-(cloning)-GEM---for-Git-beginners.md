@@ -31,16 +31,16 @@
 
 Git reference guides:
 
-[Reference list from git](https://git-scm.com/doc/ext)
+- [Reference list from git](https://git-scm.com/doc/ext)
 
-[Git commands guide](http://gitref.org/branching/#branch)
+- [Git commands guide](http://gitref.org/branching/#branch)
 
-[Git structure and visual guide](http://rogerdudler.github.io/git-guide/)
+- [Git structure and visual guide](http://rogerdudler.github.io/git-guide/)
 
-[Git branching](http://gitref.org/branching/#branch)
+- [Git branching](http://gitref.org/branching/#branch)
 
 Command Line reference guides:
 
-[Mac Terminal commands](https://ss64.com/osx/)
+- [Mac Terminal commands](https://ss64.com/osx/)
 
-[Windows Bash: installation and reference](https://msdn.microsoft.com/en-us/commandline/wsl/about)
+- [Windows Bash: installation and reference](https://msdn.microsoft.com/en-us/commandline/wsl/about)
