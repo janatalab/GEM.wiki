@@ -39,6 +39,6 @@ Barrett, F.S., Robins, R.W., & Janata, P. (2013) A brief form of the Affective N
 
 Gosling, S.D., Rentfrow, P.J., & Swann, W.B. (2003). A very brief measure of the Big-Five personality domains. *J Res Pers 37*, 504–528.
 
-Müllensiefen, D., Gingras, B., Musil, J., & Stewart L. (2014). The Musicality of Non-Musicians: An Index for Assessing Musical Sophistication in the General Population. *PLoS ONE, 9*(2): e89642. doi:10.1371/journal.pone.0089642
+Müllensiefen, D., Gingras, B., Musil, J., & Stewart L. (2014). The Musicality of Non-Musicians: An Index for Assessing Musical Sophistication in the General Population. *PLoS ONE, 9*(2): e89642. 
 
 Tomic, S. T., & Janata, P. (2007). Ensemble: A Web-based system for psychology survey and experiment management. *Behavior Research Methods, 39*(3), 635-650. 
