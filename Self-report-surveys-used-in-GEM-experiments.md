@@ -19,13 +19,10 @@ To adapt the Gold-MSI for GEM experiments, and to automate scoring, we use Ensem
 
 
 ## The Ten-Item Personality Inventory (TIPI) 
-TIPI is a brief version of the Big-Five instrument. The Big-Five personality factors are Extraversion, Agreeableness, Conscientiousness, Emotional Stability, and Openness to Experience. TIPI has been elaborated and validated in Gosling, Rentfrow, and Swann, (2003). Their paper, the inventory, scoring norms, and a scoring spreadsheet are [all freely downloadable](http://gosling.psy.utexas.edu/scales-weve-developed/ten-item-personality-measure-tipi/).
+TIPI is a brief version of the Big-Five instrument. The Big-Five personality factors are Extraversion, Agreeableness, Conscientiousness, Emotional Stability, and Openness to Experience. TIPI has been elaborated and validated in Gosling, Rentfrow, and Swann (2003). Their paper, the inventory, scoring norms, and a scoring spreadsheet are [all freely downloadable](http://gosling.psy.utexas.edu/scales-weve-developed/ten-item-personality-measure-tipi/).
 
 ## Brief form of the Affective Neuroscience Personality Scales (BANPS)
-Details coming soon...
-
-## Cooperation assessments
-Details coming soon...
+BANPS assesses play, seek, care, fear, anger, and sadness as indices of distinct affective neural systems that drive temperament and behavior. Developed by Barrett, Robins, and Janata (2013), BANPS is an both an abbreviation and an optimization of the earlier ANPS. A full description of BANPS as well as the survey itself is [freely available for download](https://www.researchgate.net/profile/Frederick_Barrett/publication/235974222_A_Brief_Form_of_the_Affective_Neuroscience_Personality_Scales/links/0c96051aa283e9c8bd000000.pdf). 
 
 ## GEM-specific surveys:
 Following each GEM jam, participants are asked the following questions on a five-point scale:
