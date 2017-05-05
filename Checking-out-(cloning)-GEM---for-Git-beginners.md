@@ -1,6 +1,6 @@
 ### Prepared by Lauren Fink, May 2017
 
-**If you want to work with the GEM code but don't have a Git account and don't know where to start, here are some easy steps to follow:**
+If you want to work with the GEM code but don't have a Git account and don't know where to start, here are some easy steps to follow:
 
 1. [Create a Git account](http://www.wikihow.com/Create-an-Account-on-GitHub)
 > store your username and password in a safe place and keep them handy for the steps to come.
