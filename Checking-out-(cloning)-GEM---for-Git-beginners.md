@@ -1,5 +1,4 @@
-### Prepared by Lauren Fink
-#### May 2017
+### Prepared by Lauren Fink, May 2017
 
 **If you want to work with the GEM code but don't have a Git account and don't know where to start, here are some easy steps to follow:**
 
