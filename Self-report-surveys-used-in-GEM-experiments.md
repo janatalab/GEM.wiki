@@ -26,10 +26,12 @@ BANPS assesses play, seek, care, fear, anger, and sadness as indices of distinct
 
 ## GEM-specific surveys:
 Following each GEM jam, participants are asked the following questions on a five-point scale:
-- To what extent did you feel in the groove?
-- To what extent did you want to continue the session?
+- To what extent did you feel in the groove when you were tapping (7 point scale)?
+- To what extend did you feel in the groove? (5 point scale)?
+- How difficult did you find the task? 
+- How much would you have liked to continue performing the task (7 point scale?) 
 - To what extent do you think you performed better or worse than others in the jamming group? 
-> 1 = significantly worse, 2 = somewhat worse, 3 = all performed equally or I did not notice differences between myself and the group, 4 = somewhat better, 5 = significantly better
+> 1 = significantly worse, 2 = somewhat worse, 3 = I did not notice differences between myself and the group, 4 = somewhat better, 5 = significantly better
 
 More details coming soon...
 
