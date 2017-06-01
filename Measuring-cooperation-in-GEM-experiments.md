@@ -13,7 +13,7 @@ In GEM experiments, each player completes five rounds of the public goods game a
 
 Below is a representation of what was presented to GEM participants via
 Ensemble (Tomic & Janata, 2007) - a Web-based system for psychology survey and
-experiment management - which presented the game via python.
+experiment management - which presented the game via Matlab.
 
 #### Page 1
 This game consists of a series of rounds. In each round, you and the other
@@ -25,15 +25,15 @@ be kept or invested. None of you will be able to see the group's total
 investment until after your decisions are submitted.
 
 The payoff to you will equal **$1.00** for each token you keep, plus a **one-
-time** payment for each of the people in your group if the total number of
-tokens invested by **all of you** is greater than or equal to a **target
-number**. (The target number and one-time per-person payment will be
-discussed in more detail below). There will be no one-time payment for each
-person if the total invested is less than the target.
+time** payment calculated as 1.5 times the group investment, divided evenly between all of you. (The payment structure will be
+discussed in more detail below). 
+
+Click Next to continue.
+[[Next button]]
 
 #### Page 2
 **Please study the example scenario below to be sure that you understand the
-structure of the task.***
+structure of the game.***
 
 **Example:**
 Suppose each of you have 3 tokens for the round and you earn 1.5 times the total
@@ -49,22 +49,25 @@ evenly between each player
 ** Example pay-offs**
 1. If you keep all three tokens and the others invest all of their tokens, your
 earnings will be:
-$1.00 x 3 tokens kept = $3.00, plus 1.5x the 6 tokens invested by your group
+$1.00 x 3 tokens kept = $3.00, plus 1.5x the 6 total tokens invested by your group
 members ($6.00 x 1.5 / 3 players) = $3.00, resulting in a total
 payoff of $6.00.
 
 2. If you invest all three tokens and the others keep all of their tokens, your
 payoff will be:
-1.5x 3 tokens invested / 3 players = $1.50
+1.5x 3 total tokens invested / 3 players = $1.50
 
 3. If you invest 1 token and keep 2 tokens and there is only 1 token invested by
-the others for a total investment is 2 tokens, you
+the others for a total investment of 2 tokens, you
 will earn $1.00 x 2 tokens kept = $2.00, plus 1.5 x $2.00 / 3 players = $1.00,
 for a total payoff of $4.00.
 
+If you understand this example, click Next to continue.
+[[Next button]]
+
 #### Page 3
 **Instructions**
-Throughout the experiment, you will play multiple rounds of the game. In all
+Throughout this experiment, you will play multiple rounds of the game. In all
 rounds you will begin with an endowment of **10 tokens**, each of which can
 either be kept or invested. The other players will also have 10 tokens.
 
@@ -100,7 +103,8 @@ earnings ($1.00 for each token you keep) plus the group investment multiplied by
 1.5 and divided evenly between all players, will be totaled at the end of this
 round and distributed regardless of whether or not you invested.
 
-[[tokens to invest dropdown menu and submit decision button]]
+[[tokens to invest dropdown menu]] 
+[[submit decision button]]
 
 #### Page 5
 **Results for Round 1:**
