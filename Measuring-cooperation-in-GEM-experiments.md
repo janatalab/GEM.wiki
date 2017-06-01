@@ -11,7 +11,7 @@ In GEM experiments, each player completes five rounds of the public goods game a
 ### Public Goods Game Instructions
 #### Adapted from [Charles Holt's Vecon Lab](http://veconlab.econ.virginia.edu/admin.htm)
 
-##### Below is a representation of what was presented to GEM participants via
+Below is a representation of what was presented to GEM participants via
 Ensemble (Tomic & Janata, 2007) - a Web-based system for psychology survey and
 experiment management - which presented the game via python.
 
