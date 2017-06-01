@@ -16,7 +16,7 @@ In GEM experiments, each player completes five rounds of the public goods game a
 Ensemble (Tomic & Janata, 2007) - a Web-based system for psychology survey and
 experiment management - which presented the game via python.
 
-##### Page 1
+#### Page 1
 This game consists of a series of rounds. In each round, you and the other
 players in this room will make decisions that will determine the amounts
 earned by each of you.
@@ -32,11 +32,11 @@ number**. (The target number and one-time per-person payment will be
 discussed in more detail below). There will be no one-time payment for each
 person if the total invested is less than the target.
 
-##### Page 2
+#### Page 2
 **Please study the example scenario below to be sure that you understand the
 structure of the task.***
 
-##### Example
+**Example:**
 Suppose each of you have 3 tokens for the round and you earn 1.5 times the total
 invested divided evenly between all players.
 
@@ -91,6 +91,8 @@ round.
 Please do not talk to other players until all rounds of the game have finished.
 
 **Click Next to begin the game**
+
+[[Next button]]
 
 #### Page 4
 **Submit decision for round 1**
