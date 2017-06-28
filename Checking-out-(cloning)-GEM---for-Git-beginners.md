@@ -36,7 +36,9 @@ Git reference guides:
 
 - [Git structure and visual guide](http://rogerdudler.github.io/git-guide/)
 
-- [Git branching](http://gitref.org/branching/#branch)
+- [Git branching](http://gitref.org/branching/#branch)  
+
+- [Git workflow](https://www.atlassian.com/git/tutorials/comparing-workflows)
 
 Command Line reference guides:
 
