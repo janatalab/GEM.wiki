@@ -16,7 +16,7 @@
 If still actively being developed, keep a modification log and/or TODO list in the file
 
 ### Example
-/*
+############################################################################################################################
 GEMGUI.py  
 
 Python code for building the graphical user interface (GUI) used in GEM experiments. The main loop to generate the GUI should be run from a separate file containing GEM preset parameters (e.g. alpha values to use, metronome tempo, data directory, etc.). For example, see gem_example.py. This code also relies on GEMIO.py which handles communication between python and Arduino as well as data output.  
@@ -41,7 +41,7 @@ Modification log:
 TODO:
 - parse incoming data and plot in data viewer
 - etc. 
-
+############################################################################################################################
 
 ## Style Conventions
 
