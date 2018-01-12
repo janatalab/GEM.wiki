@@ -24,7 +24,7 @@ convert_file(ifile, ofile)
 
 # Jupyter Notebook
 All GEM analyses are written in Python, using Jupyter Notebook.  
-If you don't have Jupyter, here are some [installation instructions].(http://jupyter.readthedocs.io/en/latest/install.html){:target="_blank"}.  
+If you don't have Jupyter, here are some [installation instructions](http://jupyter.readthedocs.io/en/latest/install.html){:target="_blank"}.  
 
 Once you have Jupyter, you can analyze your own tapping experiment data with our analysis methods. Simply:
 - navigate to your terminal or shell.
