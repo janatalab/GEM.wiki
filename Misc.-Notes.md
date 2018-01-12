@@ -21,3 +21,13 @@ ifile = "/Users/laurenfink/Documents/Arduino/20180109/GEM_dataa.csv"
 ofile = splitext(ifile)[1] * ".csv"
 convert_file(ifile, ofile)
 ```
+
+# Jupyter Notebook
+All GEM analyses are written in Python, using Jupyter Notebook.  
+If you don't have Jupyter, here are some [installation instructions].(http://jupyter.readthedocs.io/en/latest/install.html){:target="_blank"}.  
+
+Once you have Jupyter, you can analyze your own tapping experiment data with our analysis methods. Simply:
+- navigate to your terminal or shell.
+- change directory to the location of our analysis files.
+- type "jupyter notebook" to launch the Jupyter Notebook App, which will appear in a new browser window.
+- load your own tapping data, rather than our simulated data. 
