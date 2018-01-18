@@ -8,18 +8,21 @@ In Terminal, run gem_example.py
 
 Output will be written to file in specified data dir  
 
-In Terminal, launch Julia. Remember that ; switches you between Julia and shell
+In Terminal, launch Julia. 
 
 ```julia
-#change directory to the location of GEMDataReader.jl (in the GUI sub-dir)
-#then do the following:
+# Change directory to the location of GEMDataReader.jl (in the GUI sub-dir)
+# Remember that ; switches you between Julia and shell
+# Then do the following:
 !("." in LOAD_PATH) && push!(LOAD_PATH, ".")
 using GEMDataReader
 
-#convert the file "GEM_dataa.gdf" to csv in the same directory with the same filename
-ifile = "/Users/laurenfink/Documents/Arduino/20180109/GEM_dataa.csv"
+# Convert the file "GEM_test1.gdf" to .csv in the same directory with the same filename
+ifile = "/Users/laurenfink/Documents/Arduino/20180109/GEM_test1.gdf"
 ofile = splitext(ifile)[1] * ".csv"
 convert_file(ifile, ofile)
+
+# Note that a .json file containing all experiment meta-data will also be output in the same directory
 ```
 
 # Jupyter Notebook
