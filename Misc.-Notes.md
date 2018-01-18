@@ -8,6 +8,7 @@ In Terminal, run gem_example.py
 
 Output will be written to file in specified data dir  
 
+# Opening and reading .gdf files
 In Terminal, launch Julia. 
 If you don't have Julia or don't know where it's located, [this link](https://en.wikibooks.org/wiki/Introducing_Julia/Getting_started){:target="_blank"} will help.
 
