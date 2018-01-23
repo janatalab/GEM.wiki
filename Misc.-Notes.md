@@ -36,3 +36,8 @@ Once you have Jupyter, you can analyze your own tapping experiment data with our
 - change directory to the location of our analysis files.
 - type "jupyter notebook" to launch the Jupyter Notebook App, which will appear in a new browser window.
 - load your own tapping data, rather than our simulated data. 
+
+# Debugging with janata lab rig
+- debug should only be defined in constants
+- all arduino devices need to be plugged into usb port otherwise master is confused and doesn't start playing 
+- check all FSRs (right now, #3 is glitchy)
