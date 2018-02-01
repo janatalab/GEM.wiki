@@ -28,7 +28,7 @@ Developed by Levenson (1981) and used in a variety of.. TODO
 ### After each run:
 Following each GEM jam, participants are asked the following questions on a five-point scale:
 - To what extent did you feel in the groove when you were tapping (5 point scale)?
-- To what extend did you feel synchronized with the metronome (5 point scale)?
+- To what extent did you feel synchronized with the metronome (5 point scale)?
 - How much would you have liked to continue performing the task (5 point scale)?
 - To what degree did you feel you had influence over the metronome pulse (5 point scale)?
 - How much would you have liked to continue performing the task (7 point scale?) 
