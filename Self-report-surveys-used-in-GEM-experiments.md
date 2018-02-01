@@ -1,4 +1,5 @@
 ### Prepared by Lauren Fink, May 2017
+#### Last edited: 20180131 - LF
 
 Outlined below are all surveys used during GEM experiments. A brief description of each is given, with links to download the instruments for your own use. 
 
@@ -17,29 +18,40 @@ All materials relevant to the Gold-MSI, including item scoring templates, are [f
 
 To adapt the Gold-MSI for GEM experiments, and to automate scoring, we use Ensemble (Tomic & Janata, 2007) - a Web-based system for psychology survey and experiment management. Ensemble is [freely available for download](http://atonal.ucdavis.edu/ensemble/)
 
-
-## The Ten-Item Personality Inventory (TIPI) 
-TIPI is a brief version of the Big-Five instrument. The Big-Five personality factors are Extraversion, Agreeableness, Conscientiousness, Emotional Stability, and Openness to Experience. TIPI has been elaborated and validated in Gosling, Rentfrow, and Swann (2003). Their paper, the inventory, scoring norms, and a scoring spreadsheet are [all freely downloadable](http://gosling.psy.utexas.edu/scales-weve-developed/ten-item-personality-measure-tipi/).
-
 ## Brief form of the Affective Neuroscience Personality Scales (BANPS)
 BANPS assesses play, seek, care, fear, anger, and sadness as indices of distinct affective neural systems that drive temperament and behavior. Developed by Barrett, Robins, and Janata (2013), BANPS is an both an abbreviation and an optimization of the earlier ANPS. A full description of BANPS as well as the survey itself are [freely available for download](https://www.researchgate.net/profile/Frederick_Barrett/publication/235974222_A_Brief_Form_of_the_Affective_Neuroscience_Personality_Scales/links/0c96051aa283e9c8bd000000.pdf). 
 
-## GEM-specific surveys:
-Following each GEM jam, participants are asked the following questions on a five-point scale:
-- To what extent did you feel in the groove when you were tapping (7 point scale)?
-- To what extend did you feel in the groove? (5 point scale)?
-- How difficult did you find the task? 
-- How much would you have liked to continue performing the task (7 point scale?) 
-- To what extent do you think you performed better or worse than others in the jamming group? 
-> 1 = significantly worse, 2 = somewhat worse, 3 = I did not notice differences between myself and the group, 4 = somewhat better, 5 = significantly better
+## Internality, Powerful Others, and Chance (IPC) Scales  
+Developed by Levenson (1981) and used in a variety of.. TODO 
 
-More details coming soon...
+## GEM-specific surveys:
+### After each run:
+Following each GEM jam, participants are asked the following questions on a five-point scale:
+- To what extent did you feel in the groove when you were tapping (5 point scale)?
+- To what extend did you feel synchronized with the metronome (5 point scale)?
+- How much would you have liked to continue performing the task (5 point scale)?
+- To what degree did you feel you had influence over the metronome pulse (5 point scale)?
+- How much would you have liked to continue performing the task (7 point scale?) 
+- How would you rate your synchronization to the metronome, compared to how others in the group synchronized with the metronome (5 point scale)?
+> 1 = significantly worse, 2 = somewhat worse, 3 = I did not notice differences between myself and the group, 4 = somewhat better, 5 = significantly better  
+- To what extent did you feel in synchrony with the other players in the group (5 point scale)? 
+
+## After all runs:
+- I felt that over the course of the experiment it became more difficult to tap with the other people in the group (5 point scale).
+- Over the course of the experiment, I became more comfortable performing the task with the others (5 point scale).
+
+
+## STOMP
+
+## Demographic
+
+## Music Experience
 
 ### References
 Barrett, F.S., Robins, R.W., & Janata, P. (2013) A brief form of the Affective Neuroscience Personality Scales.
 *Psychological Assessment, 25*(3), 826-843.
 
-Gosling, S.D., Rentfrow, P.J., & Swann, W.B. (2003). A very brief measure of the Big-Five personality domains. *J Res Pers 37*, 504–528.
+Levenson, H. Differentiating among internality, powerful other, and chance. In H.M. Lefcourt (Ed.), *Research with the locus of control construct* (Vol. 1, pp. 15-63). New York: Academic Press. 
 
 Müllensiefen, D., Gingras, B., Musil, J., & Stewart L. (2014). The Musicality of Non-Musicians: An Index for Assessing Musical Sophistication in the General Population. *PLoS ONE, 9*(2): e89642. 
 
