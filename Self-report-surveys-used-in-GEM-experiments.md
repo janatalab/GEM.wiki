@@ -36,7 +36,7 @@ Following each GEM jam, participants are asked the following questions on a five
 > 1 = significantly worse, 2 = somewhat worse, 3 = I did not notice differences between myself and the group, 4 = somewhat better, 5 = significantly better  
 - To what extent did you feel in synchrony with the other players in the group (5 point scale)? 
 
-## After all runs:
+### After all runs:
 - I felt that over the course of the experiment it became more difficult to tap with the other people in the group (5 point scale).
 - Over the course of the experiment, I became more comfortable performing the task with the others (5 point scale).
 
