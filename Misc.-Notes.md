@@ -58,5 +58,5 @@ Testing to make sure the system can handle a much bigger data stream than what w
 - 20.9 ms is the avg time it takes to write packet 
 - all data there!
 - 444ms to send 20 packets of 255 bytes 
-
-
+Get exactly the same avg when sending data as an array of 255 bytes vs. sending individual bytes. 
+- we are only sending an array of 4 int 16s.. so again well within our range of capability. And python getting all data no problem. 
