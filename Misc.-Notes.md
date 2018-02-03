@@ -41,3 +41,22 @@ Once you have Jupyter, you can analyze your own tapping experiment data with our
 - debug should only be defined in constants
 - all arduino devices need to be plugged into usb port otherwise master is confused and doesn't start playing 
 - check all FSRs (right now, #3 is glitchy)
+
+# Testing Throughput
+The time it takes to transfer the memory into the right buffer @ 100ms delay between packets
+- packet size of 10 bytes = < 1ms delay (getting zeros so can't measure)
+- packet size of 17 bytes (the size of GEM packets) = < 1 ms per packet; avg. 113 bytes / ms (getting zeros so can't measure)
+- packet size of 255 bytes = avg 16.55 ms (15.4 bytes / ms)  
+
+We can assume that the arduino can achieve the baud rate.. but what about python side? 14.2 kb/sec 
+- writing and reading from our python buffer
+
+Can python keep up at 1ms delay, 255 bytes? Yes! Bandwidth of our total system is more than sufficient
+Testing to make sure the system can handle a much bigger data stream than what we're actually asking it to handle in our experiments. 
+- driver, pyserial, our code (which just funnels data into file)
+- avg of 12 bytes / ms is our transfer rate (14 bytes/ ms is about max given our baud rate)
+- 20.9 ms is the avg time it takes to write packet 
+- all data there!
+- 444ms to send 20 packets of 255 bytes 
+
+
