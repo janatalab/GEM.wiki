@@ -1,0 +1,28 @@
+<!-- Instructions used in GEM experiments (presented through Ensemble)-->
+<!-- 20180206 - LF -->
+
+
+<p>"Synchronize" means to be perfectly in time with something else. During each round of this experiment, your task is to synchronize your tapping with the clicks of a metronome to the best of your ability.</p>
+
+<p>Once you hear the metronome start playing, please listen for two clicks and then start tapping along on the third click.</p>
+
+<p>After you have finished tapping with the metronome, we will ask you some questions about whether you felt in synchrony with the metronome and whether you felt "in the groove" with the metronome. We define being in the groove as effortless, pleasurable synchronization.</p>
+
+<p>If you have any questions about the task or the concepts of synchronization and groove, please ask the experimenter now.</p>
+
+<p>If you are ready to begin the task, please let the experimenter know. Do not click "next" yet.</p>  
+
+
+
+
+
+
+<!-- Instructions used after each round of tapping in GEM experiments (presented through Ensemble)-->
+
+<p>Please put your iPad away and wait for the next round of the experiment to start.</p>
+
+<p>As a reminder, your task is to synchronize your tapping with the clicks of a metronome to the best of your ability.</p>
+
+<p>Once you hear the metronome start playing, please listen for two clicks and then start tapping along on the third click.</p>
+
+<p>Once you have put your iPad away and are ready to begin the task, please let the experimenter know. Do not click "next" yet.</p>
