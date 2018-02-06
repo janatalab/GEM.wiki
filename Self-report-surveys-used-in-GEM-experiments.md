@@ -12,8 +12,7 @@ Following each GEM jam, every participant is asked the following questions:
 - To what degree did you feel you had influence over the metronome pulse (5 point scale)?
 - How difficult was it to tap in synchrony with the metronome (5 point scale)?  
 
-If a group experiment, the following additional questions were asked:
-### After each run: 
+If a group experiment, the following additional questions are asked:
 - How would you rate your synchronization to the metronome, compared to how others in the group synchronized with the metronome (5 point scale)?
 > 1 = significantly worse, 2 = somewhat worse, 3 = I did not notice differences between myself and the group, 4 = somewhat better, 5 = significantly better  
 - To what extent did you feel in synchrony with the other players in the group (5 point scale)? 
@@ -23,8 +22,6 @@ If a group experiment, the following additional questions were asked:
 - Over the course of the experiment, I became more comfortable performing the task with the others (5 point scale).  
 
 
-
-After participants have completed all rounds of tapping, they fill out the following surveys:
 
 ## Demographic
 - Age
