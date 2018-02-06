@@ -14,15 +14,15 @@ Musical sophistication measured via the Gold-MSI is comprised of one general sop
 - Singing Abilities
 - Sophisticated Emotional Engagement with Music
 
-All materials relevant to the Gold-MSI, including item scoring templates, are [freely available for download](http://www.gold.ac.uk/music-mind-brain/gold-msi/).
+All materials relevant to the Gold-MSI, including item scoring templates, are [freely available for download](http://www.gold.ac.uk/music-mind-brain/gold-msi/){:target="_blank"}.
 
-To adapt the Gold-MSI for GEM experiments, and to automate scoring, we use Ensemble (Tomic & Janata, 2007) - a Web-based system for psychology survey and experiment management. Ensemble is [freely available for download](http://atonal.ucdavis.edu/ensemble/)
+To adapt the Gold-MSI for GEM experiments, and to automate scoring, we use Ensemble (Tomic & Janata, 2007) - a Web-based system for psychology survey and experiment management. Ensemble is [freely available for download](http://atonal.ucdavis.edu/ensemble/){:target="_blank"}.
 
 ## Brief form of the Affective Neuroscience Personality Scales (BANPS)
-BANPS assesses play, seek, care, fear, anger, and sadness as indices of distinct affective neural systems that drive temperament and behavior. Developed by Barrett, Robins, and Janata (2013), BANPS is an both an abbreviation and an optimization of the earlier ANPS. A full description of BANPS as well as the survey itself are [freely available for download](https://www.researchgate.net/profile/Frederick_Barrett/publication/235974222_A_Brief_Form_of_the_Affective_Neuroscience_Personality_Scales/links/0c96051aa283e9c8bd000000.pdf). 
+BANPS assesses play, seek, care, fear, anger, and sadness as indices of distinct affective neural systems that drive temperament and behavior. Developed by Barrett, Robins, and Janata (2013), BANPS is an both an abbreviation and an optimization of the earlier ANPS. A full description of BANPS as well as the survey itself are [freely available for download](https://www.researchgate.net/profile/Frederick_Barrett/publication/235974222_A_Brief_Form_of_the_Affective_Neuroscience_Personality_Scales/links/0c96051aa283e9c8bd000000.pdf){:target="_blank"}. 
 
 ## Internality, Powerful Others, and Chance (IPC) Scales  
-Developed by Levenson (1981). Available [here](http://www.hannalevenson.com/ipcscales.pdf).
+Developed by Levenson (1981). Freely available [here](http://www.hannalevenson.com/ipcscales.pdf){:target="_blank"}.
 
 ## GEM-specific surveys:
 ### After each run:
