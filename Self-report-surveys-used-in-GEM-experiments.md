@@ -14,7 +14,6 @@ Following each GEM jam, every participant is asked the following questions:
 
 If a group experiment, the following additional questions are asked:
 - How would you rate your synchronization to the metronome, compared to how others in the group synchronized with the metronome (5 point scale)?
-> 1 = significantly worse, 2 = somewhat worse, 3 = I did not notice differences between myself and the group, 4 = somewhat better, 5 = significantly better  
 - To what extent did you feel in synchrony with the other players in the group (5 point scale)? 
 
 ### After all runs:
