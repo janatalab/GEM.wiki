@@ -22,7 +22,7 @@ To adapt the Gold-MSI for GEM experiments, and to automate scoring, we use Ensem
 BANPS assesses play, seek, care, fear, anger, and sadness as indices of distinct affective neural systems that drive temperament and behavior. Developed by Barrett, Robins, and Janata (2013), BANPS is an both an abbreviation and an optimization of the earlier ANPS. A full description of BANPS as well as the survey itself are [freely available for download](https://www.researchgate.net/profile/Frederick_Barrett/publication/235974222_A_Brief_Form_of_the_Affective_Neuroscience_Personality_Scales/links/0c96051aa283e9c8bd000000.pdf). 
 
 ## Internality, Powerful Others, and Chance (IPC) Scales  
-Developed by Levenson (1981) and used in a variety of.. TODO 
+Developed by Levenson (1981). Available [here](http://www.hannalevenson.com/ipcscales.pdf).
 
 ## GEM-specific surveys:
 ### After each run:
