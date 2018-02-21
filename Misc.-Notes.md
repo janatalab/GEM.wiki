@@ -60,3 +60,7 @@ Testing to make sure the system can handle a much bigger data stream than what w
 - 444ms to send 20 packets of 255 bytes 
 Get exactly the same avg when sending data as an array of 255 bytes vs. sending individual bytes. 
 - we are only sending an array of 4 int 16s.. so again well within our range of capability. And python getting all data no problem. 
+
+# Creating DOI for Janata Lab GEM repo
+- follow these steps, when ready to go public: https://guides.github.com/activities/citable-code/
+- make sure we add license to code
