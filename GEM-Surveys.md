@@ -55,7 +55,7 @@ BANPS assesses play, seek, care, fear, anger, and sadness as indices of distinct
 Barrett, F.S., Robins, R.W., & Janata, P. (2013) A brief form of the Affective Neuroscience Personality Scales.
 *Psychological Assessment, 25*(3), 826-843.
 
-Levenson, H. Differentiating among internality, powerful other, and chance. In H.M. Lefcourt (Ed.), *Research with the locus of control construct* (Vol. 1, pp. 15-63). New York: Academic Press. 
+Levenson, H. (1981). Differentiating among internality, powerful others, and chance. In H.M. Lefcourt (Ed.), *Research with the locus of control construct* (Vol. 1, pp. 15-63). New York: Academic Press. 
 
 Müllensiefen, D., Gingras, B., Musil, J., & Stewart L. (2014). The Musicality of Non-Musicians: An Index for Assessing Musical Sophistication in the General Population. *PLoS ONE, 9*(2): e89642. 
 
