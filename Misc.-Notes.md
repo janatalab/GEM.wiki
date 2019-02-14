@@ -10,7 +10,7 @@ Output will be written to file in specified data dir
 
 # Opening and reading .gdf files
 In Terminal, launch Julia. 
-If you don't have Julia or don't know where it's located, [this link](https://en.wikibooks.org/wiki/Introducing_Julia/Getting_started){:target="_blank"} will help.
+If you don't have Julia or don't know where it's located, [this link](https://en.wikibooks.org/wiki/Introducing_Julia/Getting_started) will help.
 
 ```julia
 # Change directory to the location of GEMDataReader.jl (in the GUI sub-dir)
@@ -29,7 +29,7 @@ convert_file(ifile, ofile)
 
 # Jupyter Notebook
 All GEM analyses are written in Python, using Jupyter Notebook.  
-If you don't have Jupyter, here are some [installation instructions](http://jupyter.readthedocs.io/en/latest/install.html){:target="_blank"}.  
+If you don't have Jupyter, here are some [installation instructions](http://jupyter.readthedocs.io/en/latest/install.html).  
 
 Once you have Jupyter, you can analyze your own tapping experiment data with our analysis methods. Simply:
 - navigate to your terminal or shell.
