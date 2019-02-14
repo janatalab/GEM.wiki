@@ -1,4 +1,5 @@
 ### Prepared by Lauren Fink, May 2017
+#### Last edited Feb. 2019
 
 If you want to work with the GEM code but don't have a Git account and don't know where to start, here are some easy steps to follow:
 
@@ -23,6 +24,8 @@ If you want to work with the GEM code but don't have a Git account and don't kno
 6. Now return to your browser and [follow these instructions](https://help.github.com/articles/cloning-a-repository/){:target="_blank"}.
 
 7. GEM is now cloned to your computer! If you want to update your GEM code in the future (because we have added new features), navigate to your GEM directory in Terminal or Bash and type: git pull. 
+
+8. (for internal use or invited collaborators) If you are collaborating on aspects of the GEM code, please create your own branch and make all changes there. Here are some [basic instructions](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches){:target="_blank"} and here are some more [detailed instructions and examples](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging){:target="_blank"}.
 
 
 
