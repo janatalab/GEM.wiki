@@ -12,8 +12,7 @@ Following each GEM jam, every participant is asked the following questions:
 - To what degree did you feel you had influence over the metronome pulse (5 point scale)?
 - How difficult was it to tap in synchrony with the metronome (5 point scale)?  
 
-If more than one participant present, the following additional questions are asked:
-- How would you rate your synchronization to the metronome, compared to how others in the group synchronized with the metronome (5 point scale)?
+If more than one participant present, the following additional question is asked:
 - To what extent did you feel in synchrony with the other players in the group (5 point scale)? 
 
 ### After all runs:
@@ -41,15 +40,14 @@ Musical sophistication measured via the Gold-MSI is comprised of one general sop
 
 All materials relevant to the Gold-MSI, including item scoring templates, are [freely available for download](http://www.gold.ac.uk/music-mind-brain/gold-msi/){:target="_blank"}.
 
-To adapt the Gold-MSI for GEM experiments, and to automate scoring, we use Ensemble (Tomic & Janata, 2007) - a Web-based system for psychology survey and experiment management. Ensemble is [freely available for download](http://atonal.ucdavis.edu/ensemble/){:target="_blank"}.
-
 ## Internality, Powerful Others, and Chance (IPC) Scales  
 Developed by Levenson (1981). Freely available [here](http://www.hannalevenson.com/ipcscales.pdf){:target="_blank"}.
 
 ## Brief form of the Affective Neuroscience Personality Scales (BANPS)
 BANPS assesses play, seek, care, fear, anger, and sadness as indices of distinct affective neural systems that drive temperament and behavior. Developed by Barrett, Robins, and Janata (2013), BANPS is an both an abbreviation and an optimization of the earlier ANPS. A full description of BANPS as well as the survey itself are [freely available for download](https://www.researchgate.net/profile/Frederick_Barrett/publication/235974222_A_Brief_Form_of_the_Affective_Neuroscience_Personality_Scales/links/0c96051aa283e9c8bd000000.pdf){:target="_blank"}. 
 
-
+## Delivery of surveys
+All surveys were delivered through Ensemble (Tomic & Janata, 2007) - a Web-based system for psychology surveys and experiment management. Ensemble is [freely available for download](http://atonal.ucdavis.edu/ensemble/){:target="_blank"}. Using ensemble allowed us to automate survey collection and scoring. 
 
 ### References
 Barrett, F.S., Robins, R.W., & Janata, P. (2013) A brief form of the Affective Neuroscience Personality Scales.
