@@ -1,9 +1,6 @@
-### Prepared by Lauren Fink, May 2017
-#### Last edited Feb. 2019
+If you want to work with the GEM code, e.g. to replicate the experiment or customize the adaptive metronome functionality to suit your needs, you will need a GitHub account. If you don't have a GitHub account and don't know where to start, here are some easy steps to follow:
 
-If you want to work with the GEM code but don't have a Git account and don't know where to start, here are some easy steps to follow:
-
-1. [Create a Git account](http://www.wikihow.com/Create-an-Account-on-GitHub)
+1. [Create a GitHub account](http://www.wikihow.com/Create-an-Account-on-GitHub)
 > store your username and password in a safe place and keep them handy for the steps to come.
 
 2. [Download Git for your operating system](https://git-scm.com/downloads) and run the installer package.
@@ -31,7 +28,7 @@ If you want to work with the GEM code but don't have a Git account and don't kno
 
 ### Potentially useful resources:
 
-Git reference guides:
+#### Git reference guides:
 
 - [Reference list from git](https://git-scm.com/doc/ext)
 
@@ -43,7 +40,7 @@ Git reference guides:
 
 - [Git workflow](https://www.atlassian.com/git/tutorials/comparing-workflows)
 
-Command Line reference guides:
+#### Command Line reference guides:
 
 - [Mac Terminal commands](https://ss64.com/osx/)
 
