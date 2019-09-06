@@ -1,4 +1,4 @@
-All instructions were presented online, on an iPad, through Ensemble (cite)
+All instructions were presented online, on an iPad, through Ensemble (Tomic & Janata, 2007)
 
 ## Single-person experiment instructions (Experiments 1-2)
 
@@ -16,7 +16,7 @@ If you have any questions about the task or the concepts of synchronization and 
 
 If you are ready to begin the task, please let the experimenter know.
 
-* If Experiment 2 (hear self)* 
+*If Experiment 2 (hear self)* 
 Before the experiment starts, the experimenter will help you to adjust the volume of the sound your tap pad makes. You should aim to adjust the volume of your tap sound through the headphones so that it sounds to you equally as loud as the clicks produced by the speaker.
 
 
@@ -36,5 +36,5 @@ Please stay on this page until all others in the group have reached this point. 
 
 If you have any questions about the task or the concepts of synchronization and groove, please be sure to ask the experimenter when they come in.
 
-* If Experiment 4 (hear self)* 
+*If Experiment 4 (hear self)* 
 Before the experiment starts, the experimenter will help you to adjust the volume of the sound your tap pad makes. You should aim to adjust the volume of your tap sound through the headphones so that it sounds to you equally as loud as the clicks produced by the speaker.
