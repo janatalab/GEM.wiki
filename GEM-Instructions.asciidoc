@@ -1,28 +1,40 @@
-<!-- Instructions used in GEM experiments (presented through Ensemble)-->
-<!-- 20180206 - LF -->
+All instructions were presented online, on an iPad, through Ensemble (cite)
+
+## Single-person experiment instructions (Experiments 1-2)
+
+"Synchronize" means to be perfectly in time with something else. During each round of this experiment, your task is to synchronize your finger tapping as best you can with the regularly repeating clicks of our device. 
+
+Once you hear the device start playing, please listen for two clicks and then start tapping along on the third click. Please try to maintain the initial regular tempo of the device. By default, the device clicks at regular intervals; however, it will adapt based on your performance.
+
+Please tap in the center of the tap pad, with the index finger of your dominant hand. Keep your eyes on your own finger during the tapping task.
+
+After you have finished tapping, we will ask you some questions about whether you felt in synchrony with the device and whether you felt "in the groove". We define being in the groove as an effortless, pleasurable feeling of oneness with the task.
+
+Please do not interact with the other players during tapping or during answering of surveys.
+
+If you have any questions about the task or the concepts of synchronization and groove, please ask the experimenter now.
+
+If you are ready to begin the task, please let the experimenter know.
+
+* If Experiment 2 (hear self)* 
+Before the experiment starts, the experimenter will help you to adjust the volume of the sound your tap pad makes. You should aim to adjust the volume of your tap sound through the headphones so that it sounds to you equally as loud as the clicks produced by the speaker.
 
 
-<p>"Synchronize" means to be perfectly in time with something else. During each round of this experiment, your task is to synchronize your tapping with the clicks of a metronome to the best of your ability.</p>
+## Multi-person experiment instructions (Experiments 3-5)
 
-<p>Once you hear the metronome start playing, please listen for two clicks and then start tapping along on the third click.</p>
+"Synchronize" means to be perfectly in time with something else. During each round of this experiment, your task is to synchronize your finger tapping as best you can with the regularly repeating clicks of our device.
 
-<p>After you have finished tapping with the metronome, we will ask you some questions about whether you felt in synchrony with the metronome and whether you felt "in the groove" with the metronome. We define being in the groove as effortless, pleasurable synchronization.</p>
+Once you hear the device start playing, please listen for two clicks and then start tapping along on the third click. Please try to maintain the initial regular tempo of the device. By default, the device clicks at regular intervals; however, it will adapt based on your performance.
 
-<p>If you have any questions about the task or the concepts of synchronization and groove, please ask the experimenter now.</p>
+Please tap in the center of the tap pad, with the index finger of your dominant hand. Do not leave your finger down on the tap pad, as this will constantly register a tap. Before each round of tapping, start with your finger above the tap pad, at the ready. Throughout the experiment, keep your eyes on your own finger.
 
-<p>If you are ready to begin the task, please let the experimenter know. Do not click "next" yet.</p>  
+After you have finished tapping, we will ask you some questions about whether you felt in synchrony with the device and whether you felt "in the groove". We define being in the groove as an effortless, pleasurable feeling of oneness with the task.
 
+Please do not interact with the other players during tapping or during answering of surveys.
 
+Please stay on this page until all others in the group have reached this point. DO NOT CLICK NEXT. The experimenter will come in shortly.
 
-<!-- ******************************************************************************************************* -->
+If you have any questions about the task or the concepts of synchronization and groove, please be sure to ask the experimenter when they come in.
 
-
-<!-- Instructions used after each round of tapping in GEM experiments (presented through Ensemble)-->
-
-<p>Please put your iPad away and wait for the next round of the experiment to start.</p>
-
-<p>As a reminder, your task is to synchronize your tapping with the clicks of a metronome to the best of your ability.</p>
-
-<p>Once you hear the metronome start playing, please listen for two clicks and then start tapping along on the third click.</p>
-
-<p>Once you have put your iPad away and are ready to begin the task, please let the experimenter know. Do not click "next" yet.</p>
+* If Experiment 4 (hear self)* 
+Before the experiment starts, the experimenter will help you to adjust the volume of the sound your tap pad makes. You should aim to adjust the volume of your tap sound through the headphones so that it sounds to you equally as loud as the clicks produced by the speaker.
