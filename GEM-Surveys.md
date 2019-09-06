@@ -1,27 +1,22 @@
-### Prepared by Lauren Fink, May 2017
-#### Last edited: 20190221 - LF
+Outlined below are all surveys used during GEM experiments. A brief description of each is given, with links to download the instruments for your own use. All surveys were delivered through Ensemble (Tomic & Janata, 2007) - a Web-based system for psychology surveys and experiment management. Ensemble is [freely available for download](http://atonal.ucdavis.edu/ensemble/){:target="_blank"}. Using ensemble allowed us to automate survey collection and scoring. 
 
-Outlined below are all surveys used during GEM experiments. A brief description of each is given, with links to download the instruments for your own use. 
-
-## GEM-specific surveys:
-### After each run:
-Following each GEM jam, every participant is asked the following questions:
+## Custom, GEM-specific surveys:
+#### After each round of tapping in the single-person experiments:
 - To what extent did you feel "in the groove" when you were tapping (5 point scale)?
 - To what extent did you feel synchronized with the metronome (5 point scale)?
 - How much would you have liked to continue performing the task (5 point scale)?
 - To what degree did you feel you had influence over the metronome pulse (5 point scale)?
 - How difficult was it to tap in synchrony with the metronome (5 point scale)?  
 
-If more than one participant present, the following additional question is asked:
+#### After each round of tapping in the multi-person experiments:
+The above 5 questions were asked, followed by:
 - To what extent did you feel in synchrony with the other players in the group (5 point scale)? 
 
-### After all runs:
+#### After all rounds of tapping in the multi-person experiments, the following questions were asked:
 - I felt that over the course of the experiment it became more difficult to tap with the other people in the group (5 point scale).
 - Over the course of the experiment, I became more comfortable performing the task with the others (5 point scale).  
 
-
-
-## Demographic
+## Demographic survey
 - Age
 - Gender
 - Ethnicity
@@ -46,10 +41,8 @@ Developed by Levenson (1981). Freely available [here](http://www.hannalevenson.c
 ## Brief form of the Affective Neuroscience Personality Scales (BANPS)
 BANPS assesses play, seek, care, fear, anger, and sadness as indices of distinct affective neural systems that drive temperament and behavior. Developed by Barrett, Robins, and Janata (2013), BANPS is an both an abbreviation and an optimization of the earlier ANPS. A full description of BANPS as well as the survey itself are [freely available for download](https://www.researchgate.net/profile/Frederick_Barrett/publication/235974222_A_Brief_Form_of_the_Affective_Neuroscience_Personality_Scales/links/0c96051aa283e9c8bd000000.pdf){:target="_blank"}. 
 
-## Delivery of surveys
-All surveys were delivered through Ensemble (Tomic & Janata, 2007) - a Web-based system for psychology surveys and experiment management. Ensemble is [freely available for download](http://atonal.ucdavis.edu/ensemble/){:target="_blank"}. Using ensemble allowed us to automate survey collection and scoring. 
 
-### References
+## References
 Barrett, F.S., Robins, R.W., & Janata, P. (2013) A brief form of the Affective Neuroscience Personality Scales.
 *Psychological Assessment, 25*(3), 826-843.
 
