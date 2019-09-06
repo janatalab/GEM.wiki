@@ -15,14 +15,11 @@ using GEMDataReader
 ifile = "/Users/laurenfink/Documents/Arduino/20180109/GEM_test1.gdf"
 ofile = splitext(ifile)[1] * ".csv"
 convert_file(ifile, ofile)
-
 # Note that a .json file containing all experiment meta-data will also be output in the same directory
 
 # Example to convert a directory of files
 # This function is likely more useful and what you will want to use after you have a directory of data. The function will search subdirectories as well. 
-
 ofiles = convert_files("../Data/")
-
 # For each .gdf file, there will now be two output files with the same file name but with extensions .csv and .json.
 ```
 
