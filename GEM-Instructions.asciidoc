@@ -1,4 +1,4 @@
-All instructions were presented online, on an iPad, through Ensemble (Tomic & Janata, 2007)
+All instructions were presented online, on an iPad, through the web interface Ensemble (Tomic & Janata, 2007).
 
 ## Single-person experiment instructions (Experiments 1-2)
 
