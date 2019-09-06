@@ -36,7 +36,7 @@ Musical sophistication measured via the Gold-MSI is comprised of one general sop
 All materials relevant to the Gold-MSI, including item scoring templates, are [freely available for download](http://www.gold.ac.uk/music-mind-brain/gold-msi/).
 
 ## Internality, Powerful Others, and Chance (IPC) Scales  
-Developed by Levenson (1981). Freely available [here](http://www.hannalevenson.com/ipcscales.pdf).
+Developed by Levenson (1981). Freely available [here](http://www.hannalevenson.com/ipcscales.pdf). The IPC scales measure the degree to which participants think: 1) they have control over their own life (internality), 2) that others control events in their life (powerful other), and 3) that chance dictates their life (chance). 
 
 ## Brief form of the Affective Neuroscience Personality Scales (BANPS)
 BANPS assesses play, seek, care, fear, anger, and sadness as indices of distinct affective neural systems that drive temperament and behavior. Developed by Barrett, Robins, and Janata (2013), BANPS is an both an abbreviation and an optimization of the earlier ANPS. A full description of BANPS as well as the survey itself are [freely available for download](https://www.researchgate.net/profile/Frederick_Barrett/publication/235974222_A_Brief_Form_of_the_Affective_Neuroscience_Personality_Scales/links/0c96051aa283e9c8bd000000.pdf). 
