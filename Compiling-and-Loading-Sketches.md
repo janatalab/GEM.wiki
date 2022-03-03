@@ -5,10 +5,11 @@ The Arduino .ino sketches must be compiled and loaded onto the Metronome and Tap
 2. Sketch->Verify/Compile (Command-R)
 Note that various warnings may be thrown during compilation.
 
-# Upload the sketch:
+# Upload the sketch
 1. Select the target USB device under Tools->Port.
 2. Sketch->Upload (Command-U)
 
+# Tapper sketches
 Note: In order for each Tapper Arduino to be identified properly, it is necessary to change the ADDRESS definition in Tapper.ino for each Tapper before uploading the sketch to the Tapper:
 
 #define ADDRESS 3
