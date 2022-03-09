@@ -1,4 +1,4 @@
-The Arduino .ino sketches must be compiled and loaded onto the Metronome and Tapper Arduinos. The sketch is automatically compiled when issuing an Upload command. Note that various warnings may be thrown during compilation. The setup() function of the sketch runs automatically upon sketch upload
+The Arduino .ino sketches must be compiled and loaded onto the Metronome and Tapper Arduinos. The sketch is automatically compiled when issuing an Upload command. Note that various warnings may be thrown during compilation. The setup() function of the sketch runs automatically upon sketch upload. For reasons we do not completely understand, but probably having to do with how the sketches are stored in memory on any given upload, the sketches may not always function as expected. It seems that uploading a sketch twice mitigates these intermittent issues.
 
 # Uploading the sketch
 1. Select the target USB device under Tools->Port.
@@ -29,6 +29,17 @@ The Tapper setup() function performs the following tasks:
 6. Loads the sound
 
 ## Metronome setup()
+The Metronome setup() functions performs the following tasks:
+1. Starts communications on its Serial port
+2. Enables I2C (Wire) communications
+3. Iterates of the designated maximum number of tappers and performs:
+   1. a handshake procedure to verify that it receives signals on the interrupt pin associated with that tapper
+   2. registers the registerTap interrupt servicing routine (ISR) to the pin
+4. Initializes the sound card
+5. Loads the sound 
+
+# Setup order
+Note that the sketches execute immediately upon uploading of the sketch, the powering on of the Arduino, or the pressing of the Arduino's reset button. Thus, each of the Tapper Arduinos should be set up prior to the reseting the Metronome Arduino.
 
 # Debugging
 Debugging messages are sent to the Serial port if the DEBUG variable is defined in GEMConstants.h.
