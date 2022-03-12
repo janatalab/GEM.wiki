@@ -6,6 +6,8 @@ Note that the Serial Monitor operates only for one USB port at a time. It is use
 2. issuing the command to start the run, i.e. the playing of metronome sounds and registering of taps (GEM_START): 1
 3. issuing the command to stop the metronome tones (GEM_STOP) and enter the idle state: 0
 
+NOTE: In DEBUG mode, the bytes arriving via the Serial interface are parsed as integers and thus keyboard character values corresponding to numbers are converted to corresponding numeric byte values that are used to set state, etc.. Otherwise, the raw byte stream is read and interpreted, so numeric keyboard values can no longer be used to control the device via the Serial Monitor interface. The Python GUI must be used instead.
+
 # Via the Python GUI
 1. Navigate to the GUI directory.
 2. Invoke the GEM_adjust_vol.py script: `python GEM_example.py`
