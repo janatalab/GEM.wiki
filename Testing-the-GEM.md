@@ -13,3 +13,6 @@ NOTE: In DEBUG mode, the bytes arriving via the Serial interface are parsed as i
 2. Invoke the GEM_adjust_vol.py script: `python GEM_example.py`
 3. Enter an Experimenter ID (any string will do)
 4. Append two letters to the Subject 1 ID entry
+
+## Troubleshooting
+`serial.serialutil.PortNotOpenError: Attempting to use a port that is not open` - this means that the Arduino was probably not found. Check to make sure that the correct Arduino serial number specified in `metronome_serial_num` is being sought.
