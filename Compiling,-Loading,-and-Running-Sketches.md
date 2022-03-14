@@ -40,10 +40,12 @@ The Metronome setup() functions performs the following tasks:
 4. Initializes the sound card
 5. Loads the sound 
 
-# Setup order
-Note that the sketches execute immediately upon uploading of the sketch, the powering on of the Arduino, or the pressing of the Arduino's reset button. Thus, each of the Tapper Arduinos should be set up prior to the reseting the Metronome Arduino.
+# Order of setting up (or turning on) the Tapper and Metronome Arduinos.
+Because sketches execute immediately upon uploading of the sketch, the powering on of the Arduino, or the pressing of the Arduino's reset button, the Tapper Arduinos should be set up prior to the reseting the Metronome Arduino.
 
-# Debugging
+In practice, i.e. when controlling the Metronome Arduino from the Python GUI, the opening of the communication (Serial/USB) port will cause the Metronome Arduino to reset and run its setup() function.
+
+# Testing and Debugging
 Debugging messages are sent to the Serial port if the DEBUG variable is defined in GEMConstants.h.
 The DEBUG variable should be undefined in production mode.
 
