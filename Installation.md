@@ -14,4 +14,4 @@
 5. Navigate to the GUI folder in the git repo, e.g. `cd git/GEM/GUI`
 6. Install the Python requirements: `pip install -r requirements.txt`
 
-Proceed to the [https://github.com/janatalab/GEM/wiki/Compiling,-Loading,-and-Running-Sketches](Compiling, Loading, and Running Sketches) page.
+Proceed to the [Compiling, Loading, and Running Sketches](https://github.com/janatalab/GEM/wiki/Compiling,-Loading,-and-Running-Sketches) page.
