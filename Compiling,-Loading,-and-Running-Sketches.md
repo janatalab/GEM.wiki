@@ -3,7 +3,7 @@ A "sketch" is the program that runs on an Arduino. The Arduino .ino sketches mus
 **NOTE**: The **setup()** function of the sketch runs automatically upon sketch upload and whenever the Arduino is powered on or connected to on the serial (USB) bus.
 
 # Uploading the sketch
-1. Select the target USB device under Tools->Port.
+1. Under Tools->Port, select the USB port to which the Arduino is connected.
 2. Sketch->Upload (Command-U)
 
 # Tapper sketches
