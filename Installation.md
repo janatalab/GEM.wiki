@@ -16,4 +16,5 @@
 
 # Link to GEM libraries
 1. From within the Arduino/libraries directory, create a symbolic link (alias) to the GEM library, e.g. `ln -s ~/git/GEM/GEM .`
+
 Proceed to the [Compiling, Loading, and Running Sketches](https://github.com/janatalab/GEM/wiki/Compiling,-Loading,-and-Running-Sketches) page.
