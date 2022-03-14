@@ -1,0 +1,17 @@
+# Arduino
+1. Download the Arduino IDE from [https://www.arduino.cc/en/software](https://www.arduino.cc/en/software).
+2. Create an Arduino directory that will contain the **libraries** directory.
+3. Launch Arduino
+4. Tools->Manage Libraries...
+   1. Install the EnableInterrupt library
+   2. Install WaveHC and its dependencies
+
+# Git repo
+1. Clone the git repo into a desired location: `git clone git@github.com:janatalab/GEM.git`
+2. If necessary, install Python3.
+3. Create a virtualenv: `python3 -m venv <path_to_virtualenv>
+4. Activate the virtualenv: `source <path_to_virtualenv>/bin/activate` or `source <path_to_virtualenv>/bin/activate.csh`
+5. Navigate to the GUI folder in the git repo, e.g. `cd git/GEM/GUI`
+6. Install the Python requirements: `pip install -r requirements.txt`
+
+Proceed to the 
