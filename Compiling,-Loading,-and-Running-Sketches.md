@@ -1,6 +1,6 @@
 A "sketch" is the program that runs on an Arduino. The Arduino .ino sketches must be compiled and loaded onto the Metronome and Tapper Arduinos. The sketch is automatically compiled when issuing an Upload command. Note that various warnings may be thrown during compilation. 
 
-**NOTE**: The setup() function of the sketch runs automatically upon sketch upload and whenever the Arduino is powered on or connected to on the serial (USB) bus.
+**NOTE**: The **setup()** function of the sketch runs automatically upon sketch upload and whenever the Arduino is powered on or connected to on the serial (USB) bus.
 
 # Uploading the sketch
 1. Select the target USB device under Tools->Port.
