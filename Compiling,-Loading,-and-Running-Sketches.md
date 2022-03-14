@@ -1,4 +1,6 @@
-The Arduino .ino sketches must be compiled and loaded onto the Metronome and Tapper Arduinos. The sketch is automatically compiled when issuing an Upload command. Note that various warnings may be thrown during compilation. The setup() function of the sketch runs automatically upon sketch upload. For reasons we do not completely understand, but probably having to do with how the sketches are stored in memory on any given upload, the sketches may not always function as expected. It seems that uploading a sketch twice mitigates these intermittent issues.
+A "sketch" is the program that runs on an Arduino. The Arduino .ino sketches must be compiled and loaded onto the Metronome and Tapper Arduinos. The sketch is automatically compiled when issuing an Upload command. Note that various warnings may be thrown during compilation. 
+
+The setup() function of the sketch runs automatically upon sketch upload and whenever the Arduino is powered on or connected to on the serial (USB) bus.
 
 # Uploading the sketch
 1. Select the target USB device under Tools->Port.
@@ -44,3 +46,6 @@ Note that the sketches execute immediately upon uploading of the sketch, the pow
 # Debugging
 Debugging messages are sent to the Serial port if the DEBUG variable is defined in GEMConstants.h.
 The DEBUG variable should be undefined in production mode.
+
+# Troubleshooting
+Per the Arduino warning regarding global memory and instability, sketches can operate inconsistently if the amount of available memory is low. For reasons we do not completely understand, but probably having to do with how the sketches are stored in memory on any given upload, the sketches may not always function as expected. It seems that uploading a sketch twice can mitigate these intermittent issues.
