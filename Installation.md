@@ -1,4 +1,4 @@
-# Arduino
+# Arduino IDE and Libraries
 1. Download the Arduino IDE from [https://www.arduino.cc/en/software](https://www.arduino.cc/en/software).
 2. Create an Arduino directory that will contain the **libraries** directory.
 3. Launch Arduino
@@ -14,4 +14,6 @@
 5. Navigate to the GUI folder in the git repo, e.g. `cd git/GEM/GUI`
 6. Install the Python requirements: `pip install -r requirements.txt`
 
+# Link to GEM libraries
+1. From within the Arduino/libraries directory, create a symbolic link (alias) to the GEM library, e.g. `ln -s ~/git/GEM/GEM .`
 Proceed to the [Compiling, Loading, and Running Sketches](https://github.com/janatalab/GEM/wiki/Compiling,-Loading,-and-Running-Sketches) page.
