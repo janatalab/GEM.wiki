@@ -4,7 +4,7 @@
 3. Launch Arduino
 4. Tools->Manage Libraries...
    1. Install the EnableInterrupt library
-   2. Install WaveHC and its dependencies
+   2. Install WaveHC and its dependencies (**NOTE**: WaveHC 1.0.3 does not work. The maximum compatible version of WaveHC is 1.0.2)
 
 # Git repo
 1. Clone the git repo into a desired location: `git clone git@github.com:janatalab/GEM.git`
