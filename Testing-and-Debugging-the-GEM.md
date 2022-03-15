@@ -21,4 +21,9 @@ NOTE: In DEBUG mode, the bytes arriving via the Serial interface are parsed as i
 4. Append two letters to the Subject 1 ID entry
 
 ## Troubleshooting
-`serial.serialutil.PortNotOpenError: Attempting to use a port that is not open` - this means that the Arduino was probably not found. Check to make sure that the correct Arduino serial number specified in `metronome_serial_num` is being sought.
+### Port errors ###
+`serial.serialutil.PortNotOpenError: Attempting to use a port that is not open` - this means that the Metronome Arduino was probably not found. Check to make sure that the correct Arduino serial number specified in `metronome_serial_num` is being sought.
+
+### Sound does not play ###
+* Make sure that the volume is turned on/up.
+* Make sure that a version of WaveHC **no more recent than 1.0.2** is installed and that the sketch has been compiled/uploaded against that version.
