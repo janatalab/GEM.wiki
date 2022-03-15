@@ -6,7 +6,7 @@
    1. Install the EnableInterrupt library
    2. Install WaveHC and its dependencies (**NOTE**: WaveHC 1.0.3 does not work. The maximum compatible version of WaveHC is 1.0.2)
 
-# Git repo
+# GEM git repo
 1. Clone the git repo into a desired location: `git clone git@github.com:janatalab/GEM.git`
 2. If necessary, install Python3.
 3. Create a virtualenv: `python3 -m venv <path_to_virtualenv>
@@ -18,3 +18,7 @@
 1. From within the Arduino/libraries directory, create a symbolic link (alias) to the GEM library, e.g. `ln -s ~/git/GEM/GEM`
 
 Proceed to the [Compiling, Loading, and Running Sketches](https://github.com/janatalab/GEM/wiki/Compiling,-Loading,-and-Running-Sketches) page.
+
+# Julia (for reading the data files)
+1. Download Julia from [https://julialang.org/downloads/](https://julialang.org/downloads/)
+2. Invoke Julia in one of several ways, as described here: [https://en.wikibooks.org/wiki/Introducing_Julia/Getting_started](https://en.wikibooks.org/wiki/Introducing_Julia/Getting_started)
