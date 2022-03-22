@@ -23,3 +23,5 @@ Proceed to the [Compiling, Loading, and Running Sketches](https://github.com/jan
 1. Download Julia from [https://julialang.org/downloads/](https://julialang.org/downloads/)
 2. Invoke Julia in one of several ways, as described here: [https://en.wikibooks.org/wiki/Introducing_Julia/Getting_started](https://en.wikibooks.org/wiki/Introducing_Julia/Getting_started)
 3. Install the required JSON package: `import Pkg; Pkg.add("JSON")`
+
+NOTE: The original version of Julia was 0.6. In some newer version of Julia the file reading function read() appears to have changed, necessitating some changes to GEMDataReader.jl
