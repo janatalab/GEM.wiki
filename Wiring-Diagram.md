@@ -1,6 +1,6 @@
 Below is a wiring diagram for connecting one Tapper device to the Metronome. For a 4-person set up, repeat what is shown in the figure 3 more times. 
 
-![Wiring Diagram](https://github.com/janatalab/GEM/blob/lkfink-cosmetic/gem_wiring.svg)
+![Wiring Diagram](https://github.com/janatalab/GEM/blob/lkfink-cosmetic/gem_wiring.png)
 
 
 Below are images of our actual set up in the lab. David Miranda built a custom box to house the circuit boards and a speaker for the metronome. 
