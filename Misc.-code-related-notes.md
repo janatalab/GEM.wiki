@@ -49,12 +49,6 @@ In Terminal, run gem_example.py
 
 Output will be written to file in specified data dir  
 
-
-### Debugging the hardware
-- debug should only be defined in constants (in the C++ code)
-- all Arduino devices need to be plugged into a usb port, otherwise the master is confused and doesn't start playing 
-- check all FSRs are producing an output
-
 ### Testing data throughput
 The time it takes to transfer the memory into the right buffer @ 100ms delay between packets
 - packet size of 10 bytes = < 1ms delay (getting zeros so can't measure)
