@@ -16,3 +16,6 @@ The identification of the requisite communication and audio playback libraries a
 
 # Refinement
 Making the GEM system experiment-ready required additional work. First, the Arduino sketches had to be refactored, which Petr Janata did in March/April of 2017 resulting in the first commits to this repository. Lauren Fink and Scottie Alexander further optimized and made more robust the Arduino sketches, and implemented communications with a front-end Python script, a data saving mechanism, and also developed a Python GUI for running experiments.
+
+# Testing
+The initial set of experiments performed using the GEM are described in a separate repository: [https://github.com/janatalab/GEM-Experiments-POC](https://github.com/janatalab/GEM-Experiments-POC)
