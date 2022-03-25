@@ -7,7 +7,7 @@
    2. Install WaveHC and its dependencies (**NOTE**: WaveHC 1.0.3 does not work. The maximum compatible version of WaveHC is 1.0.2)
 
 # GEM git repo
-1. Clone the git repo into a desired location: `git clone git@github.com:janatalab/GEM.git`
+1. Clone the git repo into a desired location: `git clone git@github.com:janatalab/GEM.git`. If you are unfamiliar with the process of cloning, visit our [cloning GEM for beginners page](https://github.com/janatalab/GEM/wiki/Checking-out-(cloning)-GEM---for-Git-beginners), then return back here. 
 2. If necessary, install Python3.
 3. Create a virtualenv: `python3 -m venv <path_to_virtualenv>
 4. Activate the virtualenv: `source <path_to_virtualenv>/bin/activate` or `source <path_to_virtualenv>/bin/activate.csh`
