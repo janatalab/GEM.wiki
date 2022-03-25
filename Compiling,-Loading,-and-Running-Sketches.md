@@ -47,7 +47,7 @@ In practice, i.e. when controlling the Metronome Arduino from the Python GUI, th
 
 # Testing and Debugging
 Debugging messages are sent to the Serial port if the DEBUG variable is defined in GEMConstants.h.
-The DEBUG variable should be undefined in production mode.
+The DEBUG variable should be undefined in production mode. For additional information about debugging, see the dedicated [debugging page](https://github.com/janatalab/GEM/wiki/Testing-and-Debugging-the-GEM).
 
 # Troubleshooting
 Per the Arduino warning regarding global memory and instability, sketches can operate inconsistently if the amount of available memory is low. For reasons we do not completely understand, but probably having to do with how the sketches are stored in memory on any given upload, the sketches may not always function as expected. It seems that uploading a sketch twice can mitigate these intermittent issues.
